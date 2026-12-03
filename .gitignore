@@ -3,3 +3,15 @@
 # Ignore DevSpace cache and log folder
 .devspace/
 .idea/
+
+# python
+__pycache__/
+*.pyc
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
